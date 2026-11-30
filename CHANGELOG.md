@@ -1,3 +1,32 @@
+# NeatNote 1.5.0
+
+NeatNote is now free for up to 5 notes, with Premium for $9.99 once.
+
+## New
+- **Free version.** Every feature, for up to 5 notes. Your notes always open and edit; only adding a sixth needs Premium or a deleted note.
+- **NeatNote Premium.** $9.99 once for unlimited notes on up to 5 of your computers. Buy it on theneatnote.com, then click **Activate…** in NeatNote and approve the computer in your browser. It keeps working offline after that.
+- **Text color and highlight.** Two new toolbar buttons with six colors each. The colors adjust to every theme, and still show if the note is opened somewhere else.
+- **PDFs in your notes.** Drop, paste or use the paperclip to attach a PDF. Click it to open it in your PDF app.
+- **Export to PDF.** Export → PDF keeps colors, highlight, fonts, pictures and tables, on white paper.
+- **Six more fonts.** Patrick Hand, Gochi Hand, Courier Prime, Arvo, Fredoka and Abril Fatface. 16 fonts in all.
+- **Change notes folder.** Settings → Your notes → Change… moves your notes to another folder, or just switches to it. Put it in iCloud Drive, Dropbox, OneDrive or Google Drive to use your notes on your other computers.
+- **Welcome note.** New installs start with a short checklist of tips. Delete it when you're done.
+
+## Improved
+- **Enter keeps your formatting.** Bold, italic, color, highlight, font and size carry onto the next line, like in Word and Google Docs.
+- **macOS: opens with one click.** NeatNote is signed and notarized by Apple, and one download works on Apple Silicon and Intel Macs.
+- **macOS and Linux AppImage: updates install themselves.** From the next update on, click **Update** and NeatNote downloads the new version, checks it and restarts with it, like on Windows. If it can't replace itself, it opens the download page and quits so you can install the new version.
+- **Update check.** NeatNote now asks theneatnote.com for updates, and the release notes in the update prompt are shorter.
+
+## Changed
+- **Already using NeatNote?** Any computer that ran an earlier version stays unlimited, with nothing to sign in to.
+- **No longer open source.** 1.5 and later are no longer open source. Version 1.4 and earlier stay MIT-licensed on GitHub.
+
+## Fixed
+- **No more blank notes.** Pressing Enter with no note open no longer creates an empty "Untitled" note.
+- **Toolbar keeps up.** Bold, italic and underline light up the moment you press their shortcut.
+- **Windows: Recycle Bin.** Messages about deleted notes now say Recycle Bin on Windows.
+
 # NeatNote 1.4.0
 
 ## New
