@@ -1,3 +1,15 @@
+# NeatNote 1.6.1
+
+A fix for notes folders in iCloud Drive, Dropbox, OneDrive or Google Drive.
+
+## Fixed
+- **Choosing iCloud Drive (or Dropbox, OneDrive, Google Drive) as your notes folder.** If you picked a folder that already had other files in it, like iCloud Drive itself, all of those files showed up in NeatNote as notes that wouldn't open. NeatNote now keeps your notes in a "NeatNote" folder inside it, and says so before switching. Pick the same folder on your other computers and they find the same notes.
+- **Only notes show in NeatNote.** PDFs, Word files, photos and other files in your notes folder no longer appear in the sidebar, in search, or in the free version's note count.
+- **Moving your notes never moves anything else.** Settings → Your notes → Move my notes there copies only your notes, folders of notes, and their pictures and PDFs. Other files stay where they are, and so does any folder that has other files in it, notes and all; NeatNote tells you which ones. If some notes aren't downloaded from iCloud yet, nothing is moved until they are.
+- **Moving shows its progress.** While moving, NeatNote shows "Copying 12 of 40…", so a cloud folder that's still syncing doesn't look stuck.
+
+If your notes folder is iCloud Drive itself: open Settings → Your notes → Change…, pick iCloud Drive again, and choose Move my notes there. Your notes move into iCloud Drive › NeatNote; nothing else is touched.
+
 # NeatNote 1.6.0
 
 Align your text, choose a note's line spacing, plus fixes and safety checks.
