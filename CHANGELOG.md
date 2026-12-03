@@ -1,3 +1,27 @@
+# NeatNote 1.6.0
+
+Align your text, choose a note's line spacing, plus fixes and safety checks.
+
+## New
+- **Alignment.** Four toolbar buttons align the selected lines left, center, right or justified. Press Enter and the next line keeps the alignment. Export → PDF keeps it too.
+- **Line spacing.** A toolbar button sets the spacing of the note you have open: Compact, Normal, Relaxed or Double. Each note keeps its own, and every note starts at Normal, the spacing NeatNote always had. The spacing is saved in the note, so it follows it to your other computers, and Export → PDF keeps it.
+
+## Fixed
+- **Picture sizes.** Small, Medium and Large never make a picture bigger than it is, and they now make tall pictures shorter too. Before, a small picture set to Small could come out several times its size.
+- **Renaming right after opening a note.** If a note was slow to open, the rename box could lose the cursor to the note. It now keeps it.
+- **Windows: quicker updates.** Installing an update no longer asks "Just me or everyone" again; it keeps what you chose the first time.
+- **Windows: a failed update says so.** If an update can't be installed, NeatNote now tells you instead of doing nothing.
+
+## Improved
+- **Updates are checked again right before they install.** NeatNote already checked each download; it now checks it once more just before installing, and on macOS checks Apple's signature again after the swap. An update that fails a check is deleted and never installed.
+- **Safer shared notes folders.** If your notes folder is shared or synced, NeatNote never follows a link someone else put in it, and opening a note never loads anything the note points to before NeatNote has checked it.
+- **NeatNote won't start if its own files were changed.** A tampered copy of the app stops at once instead of running.
+- **Tighter links.** Email links only fill in the subject, message, Cc and Bcc, and activation only opens pages on theneatnote.com.
+- **Welcome note.** New installs get a tip for Export → PDF, and a last line on using NeatNote as a scratchpad: delete notes when you're done, keep the good ones in folders.
+
+## Changed
+- **Premium follows your account.** About once a day, when you're online, NeatNote checks that this computer is still on your account. If you remove it from your account, or your purchase is refunded, Premium turns off on that computer. Your notes are never touched, and nothing changes when you're offline.
+
 # NeatNote 1.5.0
 
 NeatNote is now free for up to 5 notes, with Premium for $9.99 once.
