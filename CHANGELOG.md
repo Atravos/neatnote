@@ -1,3 +1,22 @@
+# NeatNote 1.7.0
+
+Three new themes, tighter spacing, writing defaults in Settings, and pictures you can copy.
+
+## New
+- **Three new themes: Kimbie, Plum and Sakura.** 15 themes in all, plus Auto.
+- **Tight line spacing.** Single-spaced, with no gap between paragraphs, like a plain text editor. It's first in the line spacing menu.
+- **Writing defaults in Settings.** Settings → Writing now has Font, Text size, Line spacing and Spell check. The default line spacing applies to every note that doesn't have its own; the toolbar button still sets it for one note. Spell check can be turned off.
+- **Copy pictures.** Click a picture to select it, then copy, cut or paste it like text, or right-click → Copy Image. It pastes in other apps too (Messages, Teams…), and in a note it keeps its size.
+
+## Improved
+- **More room to write.** Less empty space around the text: it lines up under the note's title and goes almost to the bottom of the window.
+- **A selected picture is safe.** Return starts a new line below it, Tab moves it over, and typing a letter does nothing. Only Delete or Cut removes it.
+- **Redo with ⌘Y on a Mac** too (⌘⇧Z still works).
+- **Safer shared notes folders.** If your notes folder is shared or synced, a link or file someone else puts in it can no longer redirect a save, sneak into Move my notes there, or replace a picture or PDF in your notes.
+
+## Fixed
+- **Backspace under a PDF.** Pressing Backspace on the empty line under a PDF removed the PDF. It now removes only the empty line, as it does next to a picture.
+
 # NeatNote 1.6.1
 
 A fix for notes folders in iCloud Drive, Dropbox, OneDrive or Google Drive.
