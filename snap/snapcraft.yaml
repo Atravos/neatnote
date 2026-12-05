@@ -1,0 +1,68 @@
+# Snap package for NeatNote: repackages the released Linux .deb.
+# Each release: update version, source and source-checksum below.
+name: neatnote
+title: NeatNote
+version: '1.7.0'
+summary: A scratchpad that stays organized
+description: |
+  NeatNote is a scratchpad that stays organized: your notes are saved as
+  ordinary files on your own computer, with folders, search inside every
+  note, rich text, checklists, tables, pictures and PDFs, 16 fonts and
+  15 themes.
+
+  Free for up to 5 notes. Premium is $9.99 once, no subscription:
+  unlimited notes on up to 5 of your computers (Windows, macOS and Linux).
+license: Proprietary
+website: https://theneatnote.com
+contact: support@theneatnote.com
+icon: snap/gui/neatnote.png
+base: core24
+grade: stable
+confinement: strict
+
+platforms:
+  amd64:
+
+apps:
+  neatnote:
+    # The snap's confinement isolates the app, so Chromium's own sandbox is
+    # off (the Snap Store reserves allow-sandbox for vetted publishers)
+    command: opt/NeatNote/neatnote --no-sandbox
+    desktop: usr/share/applications/neatnote.desktop
+    extensions: [gnome]
+    plugs:
+      - home
+      - network
+      - removable-media
+      - browser-support
+    environment:
+      TMPDIR: $XDG_RUNTIME_DIR
+      # Updates come from the Snap Store, never from NeatNote itself
+      NEATNOTE_DISABLE_UPDATE_CHECK: '1'
+
+parts:
+  neatnote:
+    plugin: dump
+    source: https://github.com/Atravos/neatnote/releases/download/v1.7.0/NeatNote-1.7.0-amd64.deb
+    source-type: deb
+    source-checksum: sha256/3d75e869322ff6213b55cba742ec892e8ac85147dde55a8aa02f34a73cad9682
+    override-build: |
+      craftctl default
+      # The .deb's launcher points at /opt; inside a snap it's $SNAP/opt
+      sed -i \
+        -e 's|^Exec=.*|Exec=neatnote %U|' \
+        -e 's|^Icon=.*|Icon=${SNAP}/usr/share/icons/hicolor/1024x1024/apps/neatnote.png|' \
+        $CRAFT_PART_INSTALL/usr/share/applications/neatnote.desktop
+      # Setuid helper that can't work under snap confinement
+      rm -f $CRAFT_PART_INSTALL/opt/NeatNote/chrome-sandbox
+    stage-packages:
+      - libnss3
+      - libnspr4
+      - libxss1
+      - libxtst6
+      - libsecret-1-0
+      - libnotify4
+      - libasound2t64
+    prime:
+      - -usr/share/doc
+      - -opt/NeatNote/resources/apparmor-profile
