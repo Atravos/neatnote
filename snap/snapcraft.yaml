@@ -1,8 +1,10 @@
 # Snap package for NeatNote: repackages the released Linux .deb.
 # Each release: update version, source and source-checksum below.
-# Store revision 4 (stable, Dec 11, 2026) was built from this file with the
+# Store revision 5 (stable, Dec 11, 2026) was built from this file with the
 # source pointed at a .deb built from the app's master branch (1.7.0 plus
-# the snap notes-folder change, which keeps notes in ~/NeatNote).
+# the snap fixes in app PRs #28 and #29).
+# License stays "Proprietary": snapcraft warns about it, but `snap pack`
+# rejects the lowercase "proprietary" the warning suggests.
 name: neatnote
 title: NeatNote
 version: '1.7.0'
@@ -15,7 +17,7 @@ description: |
 
   Free for up to 5 notes. Premium is $9.99 once, no subscription:
   unlimited notes on up to 5 of your computers (Windows, macOS and Linux).
-license: proprietary
+license: Proprietary
 website: https://theneatnote.com
 contact: support@theneatnote.com
 icon: snap/gui/neatnote.png
